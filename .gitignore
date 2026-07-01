@@ -1,0 +1,14 @@
+# Ignorar o script com a consulta real de produção
+exportar_enviar.py
+
+# Ignorar credenciais e senhas locais
+.env
+
+# Ignorar planilhas locais geradas por testes
+*.xlsx
+
+# Arquivos do ambiente virtual do Python e cache
+venv/
+.venv/
+__pycache__/
+.pytest_cache/
